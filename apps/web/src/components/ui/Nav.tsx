@@ -83,7 +83,7 @@ export function Nav() {
               <Phone size={14} weight="fill" />
               <span>8141908888</span>
             </a>
-            {/* <Link
+            <Link
               to="/book"
               className="group flex items-center gap-2 bg-accent text-background text-sm font-semibold px-4 py-2 rounded-full transition-all duration-200 hover:bg-accent-bright hover:shadow-[0_0_20px_oklch(0.65_0.22_32/0.4)] active:scale-[0.97]"
             >
@@ -91,7 +91,7 @@ export function Nav() {
               <span className="w-5 h-5 rounded-full bg-background/15 flex items-center justify-center group-hover:translate-x-0.5 transition-transform duration-150">
                 <ArrowRight size={11} weight="bold" />
               </span>
-            </Link> */}
+            </Link>
           </div>
 
           {/* Mobile hamburger */}

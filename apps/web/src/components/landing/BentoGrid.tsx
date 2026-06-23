@@ -1,13 +1,12 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
 import { motion } from "motion/react";
-import { Link } from "@tanstack/react-router";
 import { Flame, Phone, ArrowRight } from "@phosphor-icons/react";
 
 function useCountUp(target: number, duration = 1800) {
   const [count, setCount] = useState(0);
-  const raf = useRef<number>();
-  const start = useRef<number>();
+  const raf = useRef<number | undefined>(undefined);
+  const start = useRef<number | undefined>(undefined);
   const triggered = useRef(false);
 
   const trigger = () => {
@@ -31,13 +30,16 @@ function BentoCell({
   children,
   className = "",
   delay = 0,
+  ref,
 }: {
   children: React.ReactNode;
   className?: string;
   delay?: number;
+  ref?: React.Ref<HTMLDivElement>;
 }) {
   return (
     <motion.div
+      ref={ref}
       className={className}
       initial={{ opacity: 0, y: 32 }}
       whileInView={{ opacity: 1, y: 0 }}
@@ -66,13 +68,13 @@ export function BentoGrid() {
             {/* Outer shell */}
             <div className="absolute inset-0 p-1.5 rounded-[1.75rem] border border-white/8 bg-white/2">
               {/* Inner core with image */}
-              <div className="relative w-full h-full rounded-[calc(1.75rem-0.375rem)] overflow-hidden shadow-[inset_0_1px_1px_rgba(255,255,255,0.06)]">
+              <div className="relative w-full h-full rounded-[1.375rem] overflow-hidden shadow-[inset_0_1px_1px_rgba(255,255,255,0.06)]">
                 <img
                   src="/images/pizza-oven-fire.png"
                   alt="Live wood-fired pizza oven at a catering event"
-                  className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 ease-[cubic-bezier(0.4,0,0.2,1)] group-hover:scale-105"
+                  className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 ease-in-out group-hover:scale-105"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-[oklch(0.06_0.005_40/0.90)] via-[oklch(0.06_0.005_40/0.4)] to-transparent" />
+                <div className="absolute inset-0 bg-linear-to-t from-[oklch(0.06_0.005_40/0.90)] via-[oklch(0.06_0.005_40/0.4)] to-transparent" />
                 <div className="absolute bottom-0 left-0 right-0 p-8 md:p-10">
                   <h3 className="text-[clamp(2rem,4vw,3rem)] font-black text-foreground tracking-tight leading-tight mb-3">
                     Live Fire<br />Experience
@@ -115,13 +117,13 @@ export function BentoGrid() {
             className="md:col-span-5 relative rounded-[1.75rem] overflow-hidden min-h-[320px] group border border-white/6"
           >
             <div className="absolute inset-0 p-1.5 rounded-[1.75rem] border border-white/8 bg-white/2">
-              <div className="relative w-full h-full rounded-[calc(1.75rem-0.375rem)] overflow-hidden shadow-[inset_0_1px_1px_rgba(255,255,255,0.06)]">
+              <div className="relative w-full h-full rounded-[1.375rem] overflow-hidden shadow-[inset_0_1px_1px_rgba(255,255,255,0.06)]">
                 <img
                   src="/images/pizza-dough.png"
                   alt="Chef stretching Neapolitan pizza dough by hand"
-                  className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 ease-[cubic-bezier(0.4,0,0.2,1)] group-hover:scale-105"
+                  className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 ease-in-out group-hover:scale-105"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-[oklch(0.06_0.005_40/0.88)] via-transparent to-transparent" />
+                <div className="absolute inset-0 bg-linear-to-t from-[oklch(0.06_0.005_40/0.88)] via-transparent to-transparent" />
                 <div className="absolute bottom-0 left-0 right-0 p-7">
                   <h3 className="text-2xl font-bold text-foreground tracking-tight mb-1.5">Handcrafted Dough</h3>
                   <p className="text-foreground-muted text-sm leading-relaxed max-w-[28ch]">

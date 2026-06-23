@@ -1,8 +1,7 @@
 "use client";
-import { useRef, useEffect } from "react";
-import { motion, useReducedMotion } from "motion/react";
 import { Link } from "@tanstack/react-router";
-import { ArrowRight, MapPin } from "@phosphor-icons/react";
+import { motion, useReducedMotion } from "motion/react";
+import { MapPin, ArrowRight } from "@phosphor-icons/react";
 
 const STAGGER_TEXT = ["LIVE.", "FIRE.", "NEAPOLITAN."];
 
@@ -10,7 +9,7 @@ export function Hero() {
   const reduce = useReducedMotion();
 
   return (
-    <section className="relative min-h-[100dvh] flex items-center overflow-hidden">
+    <section className="relative min-h-dvh flex items-center overflow-hidden">
       {/* Ambient mesh gradient */}
       <div className="absolute inset-0 pointer-events-none" aria-hidden>
         <div
@@ -82,7 +81,7 @@ export function Hero() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, delay: 0.8, ease: [0.4, 0, 0.2, 1] }}
           >
-            {/* <Link
+            <Link
               to="/book"
               className="group flex items-center gap-3 bg-accent text-background font-bold text-base px-7 py-4 rounded-full transition-all duration-200 hover:bg-accent-bright hover:shadow-[0_0_32px_oklch(0.65_0.22_32/0.45)] active:scale-[0.97]"
             >
@@ -90,7 +89,7 @@ export function Hero() {
               <span className="w-8 h-8 rounded-full bg-background/15 flex items-center justify-center group-hover:translate-x-1 group-hover:-translate-y-px transition-transform duration-200">
                 <ArrowRight size={15} weight="bold" />
               </span>
-            </Link> */}
+            </Link>
             <a
               href="#events"
               className="flex items-center gap-2 text-foreground-muted border border-white/10 px-7 py-4 rounded-full text-base hover:text-foreground hover:border-white/20 hover:bg-white/4 transition-all duration-200 active:scale-[0.97]"
@@ -124,9 +123,9 @@ export function Hero() {
           transition={{ duration: 0.9, delay: 0.3, ease: [0.19, 1, 0.22, 1] }}
         >
           {/* Outer shell */}
-          <div className="relative rounded-[2rem] p-2 border border-white/8 bg-white/3 shadow-[0_24px_80px_oklch(0_0_0/0.5)]">
+          <div className="relative rounded-4xl p-2 border border-white/8 bg-white/3 shadow-[0_24px_80px_oklch(0_0_0/0.5)]">
             {/* Inner core */}
-            <div className="rounded-[calc(2rem-0.5rem)] overflow-hidden shadow-[inset_0_1px_1px_rgba(255,255,255,0.08)]">
+            <div className="rounded-[1.5rem] overflow-hidden shadow-[inset_0_1px_1px_rgba(255,255,255,0.08)]">
               <img
                 src="/images/hero-pizza.png"
                 alt="Live Neapolitan pizza freshly out of a wood-fired oven"
@@ -170,7 +169,7 @@ export function Hero() {
         animate={{ opacity: 1 }}
         transition={{ delay: 1.5, duration: 0.5 }}
       >
-        <div className="w-px h-12 bg-gradient-to-b from-transparent to-foreground-faint/40" />
+        <div className="w-px h-12 bg-linear-to-b from-transparent to-foreground-faint/40" />
       </motion.div>
     </section>
   );

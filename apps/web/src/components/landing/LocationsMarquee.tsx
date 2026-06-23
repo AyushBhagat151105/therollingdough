@@ -19,8 +19,8 @@ export function LocationsMarquee() {
       style={{ background: "oklch(0.11 0.006 38)" }}
     >
       {/* Fade edges */}
-      <div className="absolute inset-y-0 left-0 w-24 bg-gradient-to-r from-[oklch(0.11_0.006_38)] to-transparent z-10 pointer-events-none" />
-      <div className="absolute inset-y-0 right-0 w-24 bg-gradient-to-l from-[oklch(0.11_0.006_38)] to-transparent z-10 pointer-events-none" />
+      <div className="absolute inset-y-0 left-0 w-24 bg-linear-to-r from-[oklch(0.11_0.006_38)] to-transparent z-10 pointer-events-none" />
+      <div className="absolute inset-y-0 right-0 w-24 bg-linear-to-l from-[oklch(0.11_0.006_38)] to-transparent z-10 pointer-events-none" />
 
       {/* Marquee track — duplicated for seamless loop */}
       <div

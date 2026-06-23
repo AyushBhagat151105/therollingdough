@@ -76,7 +76,7 @@ export function HowItWorks() {
     >
       <div
         ref={trackRef}
-        className="flex h-[100dvh] items-center"
+        className="flex h-dvh items-center"
       >
         {/* Intro slide */}
         <div className="min-w-[40vw] md:min-w-[30vw] h-full flex flex-col justify-center px-12 md:px-20 border-r border-white/6 shrink-0">
@@ -92,7 +92,7 @@ export function HowItWorks() {
         </div>
 
         {/* Step slides */}
-        {STEPS.map((step, i) => {
+        {STEPS.map((step) => {
           const Icon = step.icon;
           return (
             <div
@@ -102,7 +102,7 @@ export function HowItWorks() {
               {/* Outer shell — Double-Bezel card */}
               <div className="rounded-[1.75rem] p-2 border border-white/8 bg-surface-raised/60">
                 {/* Inner core */}
-                <div className="rounded-[calc(1.75rem-0.5rem)] bg-surface p-8 shadow-[inset_0_1px_1px_rgba(255,255,255,0.04)]">
+                <div className="rounded-[1.25rem] bg-surface p-8 shadow-[inset_0_1px_1px_rgba(255,255,255,0.04)]">
                   {/* Step number + icon */}
                   <div className="flex items-center justify-between mb-8">
                     <span className="font-mono text-[11px] text-foreground-faint uppercase tracking-[0.15em]">
@@ -114,7 +114,7 @@ export function HowItWorks() {
                   </div>
 
                   {/* Headline */}
-                  <h3 className="text-[clamp(1.8rem,3vw,2.5rem)] font-black text-foreground tracking-tight leading-[1.0] mb-4 whitespace-pre-line">
+                  <h3 className="text-[clamp(1.8rem,3vw,2.5rem)] font-black text-foreground tracking-tight leading-none mb-4 whitespace-pre-line">
                     {step.title}
                   </h3>
 

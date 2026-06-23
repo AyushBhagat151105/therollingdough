@@ -94,7 +94,7 @@ export const createBookingSchema = eventDetailsSchema
 
 export const updateBookingStatusSchema = z.object({
   bookingId: z.string().min(1, "Booking ID required"),
-  status: z.enum(["ACCEPTED", "REJECTED", "CANCELLED"]),
+  status: z.enum(["PENDING", "ACCEPTED", "REJECTED", "CANCELLED"]),
   ownerNote: z.string().max(500).optional(),
 });
 

@@ -10,10 +10,10 @@ const REVIEWS = [
     company: "Aislogi Solutions",
   },
   {
-    quote: "Best catering decision we've ever made. The unlimited Neapolitan pizzas kept 150 guests happy, and the team managed everything beautifully.",
-    author: "Nisha Shah",
-    role: "Host",
-    company: "Private Wedding Reception",
+    quote: "Once you do Neapolitan style there is no going back - light, digestive, and the most authentic way. Love your work!",
+    author: "Lay Shah",
+    role: "Event Guest",
+    company: "Ahmedabad (@layshah1)",
   },
   {
     quote: "Stellar performance. We booked them for a milestone birthday in Anand, and our guests are still talking about the live wood-fired oven.",

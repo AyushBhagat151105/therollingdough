@@ -3,8 +3,6 @@ import { useRef, useEffect } from "react";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useReducedMotion } from "motion/react";
-import { Link } from "@tanstack/react-router";
-import { ArrowRight } from "@phosphor-icons/react";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -84,7 +82,7 @@ export function EventStackSection() {
       {EVENTS.map((ev, i) => (
         <div
           key={ev.id}
-          className="stack-card sticky top-0 min-h-[100dvh] relative overflow-hidden"
+          className="stack-card sticky top-0 min-h-dvh overflow-hidden"
           style={{ zIndex: i + 1 }}
         >
           {/* Full-bleed background image */}
@@ -96,11 +94,11 @@ export function EventStackSection() {
           />
 
           {/* Dark overlay gradient from bottom */}
-          <div className="absolute inset-0 bg-gradient-to-t from-[oklch(0.05_0_0/0.92)] via-[oklch(0.05_0_0/0.55)] to-transparent" />
-          <div className="absolute inset-0 bg-gradient-to-r from-[oklch(0.05_0_0/0.4)] to-transparent" />
+          <div className="absolute inset-0 bg-linear-to-t from-[oklch(0.05_0_0/0.92)] via-[oklch(0.05_0_0/0.55)] to-transparent" />
+          <div className="absolute inset-0 bg-linear-to-r from-[oklch(0.05_0_0/0.4)] to-transparent" />
 
           {/* Content */}
-          <div className="relative h-full min-h-[100dvh] flex flex-col justify-end p-8 md:p-16 max-w-[1400px] mx-auto w-full">
+          <div className="relative h-full min-h-dvh flex flex-col justify-end p-8 md:p-16 max-w-[1400px] mx-auto w-full">
             <div className="max-w-2xl">
               {/* Label */}
               <div className="font-mono text-[11px] uppercase tracking-[0.22em] text-foreground-faint mb-4">
@@ -108,7 +106,7 @@ export function EventStackSection() {
               </div>
 
               {/* Headline */}
-              <h2 className="text-[clamp(2.8rem,6vw,5rem)] font-black leading-[0.92] tracking-[-0.025em] text-foreground mb-5 whitespace-pre-line">
+              <h2 className="text-[clamp(2.8rem,6vw,5rem)] font-black leading-[0.92] tracking-tight text-foreground mb-5 whitespace-pre-line">
                 {ev.headline}
               </h2>
 
