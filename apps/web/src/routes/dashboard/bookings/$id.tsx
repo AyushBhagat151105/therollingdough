@@ -23,6 +23,8 @@ import {
   Check,
   X,
   ArrowClockwise,
+  CheckCircle,
+  XCircle,
 } from "@phosphor-icons/react";
 import { toast } from "sonner";
 import { motion } from "motion/react";
@@ -313,11 +315,49 @@ function BookingDetailPage() {
         <div className="space-y-6">
           {/* Metadata info */}
           <div className="bg-surface border border-white/8 rounded-2xl p-6 space-y-4 text-xs font-mono">
-            <div className="flex items-center gap-2 text-foreground-muted">
-              <Clock size={14} />
-              <span>SUBMITTED:</span>
+            <div>
+              <div className="flex items-center gap-2 text-foreground-muted">
+                <Clock size={14} />
+                <span>SUBMITTED:</span>
+              </div>
+              <span className="text-foreground font-semibold block mt-1">{createdDate}</span>
             </div>
-            <span className="text-foreground font-semibold block">{createdDate}</span>
+
+            {booking.ownerNotifiedAt && (
+              <div className="border-t border-white/4 pt-3">
+                <div className="flex items-center gap-2 text-foreground-muted">
+                  <CheckCircle size={14} className="text-green-500" />
+                  <span>OWNER NOTIFIED:</span>
+                </div>
+                <span className="text-foreground font-semibold block mt-1">
+                  {new Date(booking.ownerNotifiedAt).toLocaleString("en-IN")}
+                </span>
+              </div>
+            )}
+
+            {booking.customerConfirmedAt && (
+              <div className="border-t border-white/4 pt-3">
+                <div className="flex items-center gap-2 text-foreground-muted">
+                  <CheckCircle size={14} className="text-green-500" />
+                  <span>CUSTOMER CONFIRMED:</span>
+                </div>
+                <span className="text-foreground font-semibold block mt-1">
+                  {new Date(booking.customerConfirmedAt).toLocaleString("en-IN")}
+                </span>
+              </div>
+            )}
+
+            {booking.customerRejectedAt && (
+              <div className="border-t border-white/4 pt-3">
+                <div className="flex items-center gap-2 text-foreground-muted">
+                  <XCircle size={14} className="text-red-500" />
+                  <span>CUSTOMER REJECTED:</span>
+                </div>
+                <span className="text-foreground font-semibold block mt-1">
+                  {new Date(booking.customerRejectedAt).toLocaleString("en-IN")}
+                </span>
+              </div>
+            )}
           </div>
 
           {/* Action Panel (PENDING only) */}

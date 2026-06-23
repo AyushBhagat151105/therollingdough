@@ -14,6 +14,7 @@ export function DashboardHeader({ onMenuClick, userName }: DashboardHeaderProps)
     if (path.startsWith("/dashboard/bookings/")) return "Booking Details";
     if (path.startsWith("/dashboard/bookings")) return "Bookings Management";
     if (path.startsWith("/dashboard/calendar")) return "Catering Schedule";
+    if (path.startsWith("/dashboard/settings")) return "Account Settings";
     return "Catering Overview";
   };
 

@@ -92,6 +92,7 @@ export const updateBookingStatus = createServerFn({ method: "POST" })
   .middleware([authMiddleware])
   .validator(updateBookingStatusSchema)
   .handler(async ({ data, context }) => {
+    console.log("[updateBookingStatus] Triggered with:", data);
     if (!context.session) {
       throw new Error("UNAUTHORIZED");
     }

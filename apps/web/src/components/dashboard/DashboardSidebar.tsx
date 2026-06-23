@@ -2,7 +2,7 @@ import { Link, useNavigate, useLocation } from "@tanstack/react-router";
 import { useBookingStats } from "@/lib/queries/bookings";
 import { signOut } from "@/lib/auth-client";
 import { cn } from "@/lib/utils";
-import { House, Calendar, Clock, SignOut, X, CalendarBlank } from "@phosphor-icons/react";
+import { House, Calendar, Clock, SignOut, X, CalendarBlank, Gear } from "@phosphor-icons/react";
 import { Z } from "@/lib/z-index";
 import { motion, AnimatePresence } from "motion/react";
 
@@ -51,6 +51,11 @@ export function DashboardSidebar({ isOpen, onClose, userName, userEmail }: Dashb
       label: "Calendar View",
       to: "/dashboard/calendar" as const,
       icon: Calendar,
+    },
+    {
+      label: "Settings",
+      to: "/dashboard/settings" as const,
+      icon: Gear,
     },
   ];
 

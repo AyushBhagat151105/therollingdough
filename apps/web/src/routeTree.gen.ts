@@ -15,6 +15,7 @@ import { Route as BookRouteImport } from './routes/book'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as DashboardIndexRouteImport } from './routes/dashboard/index'
 import { Route as BookSuccessRouteImport } from './routes/book_.success'
+import { Route as DashboardSettingsIndexRouteImport } from './routes/dashboard/settings/index'
 import { Route as DashboardCalendarIndexRouteImport } from './routes/dashboard/calendar/index'
 import { Route as DashboardBookingsIndexRouteImport } from './routes/dashboard/bookings/index'
 import { Route as DashboardBookingsIdRouteImport } from './routes/dashboard/bookings/$id'
@@ -50,6 +51,11 @@ const BookSuccessRoute = BookSuccessRouteImport.update({
   path: '/book/success',
   getParentRoute: () => rootRouteImport,
 } as any)
+const DashboardSettingsIndexRoute = DashboardSettingsIndexRouteImport.update({
+  id: '/settings/',
+  path: '/settings/',
+  getParentRoute: () => DashboardRoute,
+} as any)
 const DashboardCalendarIndexRoute = DashboardCalendarIndexRouteImport.update({
   id: '/calendar/',
   path: '/calendar/',
@@ -82,6 +88,7 @@ export interface FileRoutesByFullPath {
   '/dashboard/bookings/$id': typeof DashboardBookingsIdRoute
   '/dashboard/bookings/': typeof DashboardBookingsIndexRoute
   '/dashboard/calendar/': typeof DashboardCalendarIndexRoute
+  '/dashboard/settings/': typeof DashboardSettingsIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
@@ -93,6 +100,7 @@ export interface FileRoutesByTo {
   '/dashboard/bookings/$id': typeof DashboardBookingsIdRoute
   '/dashboard/bookings': typeof DashboardBookingsIndexRoute
   '/dashboard/calendar': typeof DashboardCalendarIndexRoute
+  '/dashboard/settings': typeof DashboardSettingsIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -106,6 +114,7 @@ export interface FileRoutesById {
   '/dashboard/bookings/$id': typeof DashboardBookingsIdRoute
   '/dashboard/bookings/': typeof DashboardBookingsIndexRoute
   '/dashboard/calendar/': typeof DashboardCalendarIndexRoute
+  '/dashboard/settings/': typeof DashboardSettingsIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -120,6 +129,7 @@ export interface FileRouteTypes {
     | '/dashboard/bookings/$id'
     | '/dashboard/bookings/'
     | '/dashboard/calendar/'
+    | '/dashboard/settings/'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
@@ -131,6 +141,7 @@ export interface FileRouteTypes {
     | '/dashboard/bookings/$id'
     | '/dashboard/bookings'
     | '/dashboard/calendar'
+    | '/dashboard/settings'
   id:
     | '__root__'
     | '/'
@@ -143,6 +154,7 @@ export interface FileRouteTypes {
     | '/dashboard/bookings/$id'
     | '/dashboard/bookings/'
     | '/dashboard/calendar/'
+    | '/dashboard/settings/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -198,6 +210,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof BookSuccessRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/dashboard/settings/': {
+      id: '/dashboard/settings/'
+      path: '/settings'
+      fullPath: '/dashboard/settings/'
+      preLoaderRoute: typeof DashboardSettingsIndexRouteImport
+      parentRoute: typeof DashboardRoute
+    }
     '/dashboard/calendar/': {
       id: '/dashboard/calendar/'
       path: '/calendar'
@@ -234,6 +253,7 @@ interface DashboardRouteChildren {
   DashboardBookingsIdRoute: typeof DashboardBookingsIdRoute
   DashboardBookingsIndexRoute: typeof DashboardBookingsIndexRoute
   DashboardCalendarIndexRoute: typeof DashboardCalendarIndexRoute
+  DashboardSettingsIndexRoute: typeof DashboardSettingsIndexRoute
 }
 
 const DashboardRouteChildren: DashboardRouteChildren = {
@@ -241,6 +261,7 @@ const DashboardRouteChildren: DashboardRouteChildren = {
   DashboardBookingsIdRoute: DashboardBookingsIdRoute,
   DashboardBookingsIndexRoute: DashboardBookingsIndexRoute,
   DashboardCalendarIndexRoute: DashboardCalendarIndexRoute,
+  DashboardSettingsIndexRoute: DashboardSettingsIndexRoute,
 }
 
 const DashboardRouteWithChildren = DashboardRoute._addFileChildren(
