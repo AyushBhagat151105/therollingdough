@@ -13,7 +13,7 @@ export const env = createEnv({
     RESEND_FROM_EMAIL: z.string().email().default("onboarding@resend.dev"),
     OWNER_EMAIL: z.string().email().default("onboarding@resend.dev"),
     FROM_EMAIL: z.string().email().default("onboarding@resend.dev"),
-    OWNER_NAME: z.string().default("The Rolling Dough"),
+    OWNER_NAME: z.string().default("The pizza house"),
   },
   runtimeEnv: process.env,
   emptyStringAsUndefined: true,

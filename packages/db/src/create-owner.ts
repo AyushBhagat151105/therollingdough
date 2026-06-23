@@ -7,7 +7,7 @@ async function createOwner() {
     body: {
       email: "owner@therollingdough.com",
       password: "SecurePassword123!",
-      name: "The Rolling Dough Owner",
+      name: "The pizza house Owner",
     },
   });
 

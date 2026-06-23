@@ -105,7 +105,7 @@ function LoginPage() {
           {/* Mobile logo */}
           <div className="md:hidden mb-10">
             <span className="text-accent font-mono text-xs uppercase tracking-[0.2em]">
-              The Rolling Dough
+              The pizza house
             </span>
           </div>
 

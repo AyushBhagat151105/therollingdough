@@ -21,7 +21,7 @@ export function BookingRejection({ booking }: Props) {
 
           {/* Header */}
           <Section style={header}>
-            <Text style={brandName}>🍕 The Rolling Dough</Text>
+            <Text style={brandName}>🍕 The pizza house</Text>
             <Heading style={h1}>Your Booking Request Status</Heading>
           </Section>
 
@@ -30,7 +30,7 @@ export function BookingRejection({ booking }: Props) {
           {/* Message */}
           <Section style={section}>
             <Text style={text}>Dear {booking.customerName},</Text>
-            
+
             <Text style={text}>
               Thank you for your interest in our live Neapolitan pizza catering services.
             </Text>
@@ -69,7 +69,7 @@ export function BookingRejection({ booking }: Props) {
 
           {/* Footer */}
           <Section style={footer}>
-            <Text style={footerText}>The Rolling Dough · 8141908888 · Ahmedabad, Gujarat</Text>
+            <Text style={footerText}>The pizza house · 8141908888 · Ahmedabad, Gujarat</Text>
           </Section>
 
         </Container>
@@ -81,52 +81,52 @@ export function BookingRejection({ booking }: Props) {
 // ── Styles ──────────────────────────────────────────────────────
 const body = {
   backgroundColor: "#111110",
-  fontFamily:      "'Segoe UI', Arial, sans-serif",
-  margin:          "0",
-  padding:         "0",
+  fontFamily: "'Segoe UI', Arial, sans-serif",
+  margin: "0",
+  padding: "0",
 };
 const container = {
-  maxWidth:        "600px",
-  margin:          "40px auto",
+  maxWidth: "600px",
+  margin: "40px auto",
   backgroundColor: "#1a1a19",
-  borderRadius:    "16px",
-  overflow:        "hidden",
-  border:          "1px solid rgba(255,255,255,0.08)",
+  borderRadius: "16px",
+  overflow: "hidden",
+  border: "1px solid rgba(255,255,255,0.08)",
 };
 const header = {
   backgroundColor: "#111110",
-  padding:         "32px 40px 24px",
-  borderBottom:    "1px solid rgba(255,255,255,0.08)",
+  padding: "32px 40px 24px",
+  borderBottom: "1px solid rgba(255,255,255,0.08)",
 };
 const brandName = { color: "#e06c2e", fontSize: "14px", margin: "0 0 8px", fontWeight: "600" };
-const h1       = { color: "#f5f4f0", fontSize: "24px", margin: "0", fontWeight: "700", lineHeight: "1.2" };
-const section  = { padding: "24px 40px" };
-const text     = { color: "#f5f4f0", fontSize: "14px", lineHeight: "1.5", margin: "0 0 16px" };
+const h1 = { color: "#f5f4f0", fontSize: "24px", margin: "0", fontWeight: "700", lineHeight: "1.2" };
+const section = { padding: "24px 40px" };
+const text = { color: "#f5f4f0", fontSize: "14px", lineHeight: "1.5", margin: "0 0 16px" };
 const highlightText = { color: "#e06c2e", fontWeight: "600" };
 const noteContainer = {
   backgroundColor: "rgba(224,108,46,0.03)",
-  borderLeft:      "3px solid #e06c2e",
-  padding:         "16px 20px",
-  margin:          "20px 0",
-  borderRadius:    "0 8px 8px 0",
+  borderLeft: "3px solid #e06c2e",
+  padding: "16px 20px",
+  margin: "20px 0",
+  borderRadius: "0 8px 8px 0",
 };
 const noteTitle = { color: "#e06c2e", fontSize: "12px", fontWeight: "700", textTransform: "uppercase" as const, margin: "0 0 4px", letterSpacing: "0.05em" };
-const noteBody  = { color: "#f5f4f0", fontSize: "13.5px", fontStyle: "italic", margin: "0", lineHeight: "1.5" };
-const divider  = { borderColor: "rgba(255,255,255,0.08)", margin: "0" };
-const list     = { paddingLeft: "20px", margin: "0 0 16px", color: "#f5f4f0" };
+const noteBody = { color: "#f5f4f0", fontSize: "13.5px", fontStyle: "italic", margin: "0", lineHeight: "1.5" };
+const divider = { borderColor: "rgba(255,255,255,0.08)", margin: "0" };
+const list = { paddingLeft: "20px", margin: "0 0 16px", color: "#f5f4f0" };
 const listItem = { fontSize: "13px", color: "#d5d4d0", margin: "8px 0", lineHeight: "1.5" };
 const ctaSection = { padding: "24px 40px 32px", textAlign: "center" as const };
-const ctaButton  = {
+const ctaButton = {
   backgroundColor: "#e06c2e",
-  color:           "#111110",
-  padding:         "14px 28px",
-  borderRadius:    "100px",
-  fontSize:        "14px",
-  fontWeight:      "700",
-  textDecoration:  "none",
-  display:         "inline-block",
+  color: "#111110",
+  padding: "14px 28px",
+  borderRadius: "100px",
+  fontSize: "14px",
+  fontWeight: "700",
+  textDecoration: "none",
+  display: "inline-block",
 };
-const footer     = { padding: "20px 40px", borderTop: "1px solid rgba(255,255,255,0.08)" };
+const footer = { padding: "20px 40px", borderTop: "1px solid rgba(255,255,255,0.08)" };
 const footerText = { color: "#555550", fontSize: "12px", margin: "0", textAlign: "center" as const };
 
 export default BookingRejection;

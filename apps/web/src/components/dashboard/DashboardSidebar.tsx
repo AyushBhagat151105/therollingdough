@@ -87,11 +87,11 @@ export function DashboardSidebar({ isOpen, onClose, userName, userEmail }: Dashb
         <div className="h-20 flex items-center justify-between px-6 border-b border-white/8">
           <Link to="/" className="flex items-center gap-2.5 text-foreground font-bold text-sm tracking-tight">
             <img
-              src="/images/logo.jpg"
-              alt="The Rolling Dough Logo"
+              src="/images/images.jpg"
+              alt="The pizza house Logo"
               className="w-8 h-8 rounded-full object-cover border border-white/10"
             />
-            <span>The Rolling Dough</span>
+            <span>The pizza house</span>
           </Link>
           {onClose && (
             <button

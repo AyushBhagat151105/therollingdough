@@ -52,13 +52,13 @@ export function Nav() {
           {/* Logo */}
           <Link to="/" className="flex items-center gap-2.5 text-foreground font-bold text-sm tracking-tight shrink-0">
             <img
-              src="/images/logo.jpg"
-              alt="The Rolling Dough Logo"
+              src="/images/images.jpg"
+              alt="The pizza house Logo"
               className="w-8 h-8 rounded-full object-cover border border-white/10 shadow-sm"
               width={32}
               height={32}
             />
-            <span>The Rolling Dough</span>
+            <span>The pizza house</span>
           </Link>
 
           {/* Desktop nav links */}

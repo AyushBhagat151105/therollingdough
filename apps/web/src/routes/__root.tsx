@@ -21,7 +21,7 @@ export const Route = createRootRouteWithContext<RouterAppContext>()({
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       {
         title:
-          "The Rolling Dough | Live Neapolitan Pizza Catering — Ahmedabad, Nadiad, Anand, Vadodara",
+          "The pizza house | Live Neapolitan Pizza Catering — Ahmedabad, Nadiad, Anand, Vadodara",
       },
       {
         name: "description",
@@ -32,7 +32,7 @@ export const Route = createRootRouteWithContext<RouterAppContext>()({
       { property: "og:type", content: "website" },
       {
         property: "og:title",
-        content: "The Rolling Dough | Live Fire Pizza Catering, Gujarat",
+        content: "The pizza house | Live Fire Pizza Catering, Gujarat",
       },
       {
         property: "og:description",

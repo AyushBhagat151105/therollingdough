@@ -8,7 +8,7 @@
 
 | Property | Value |
 |----------|-------|
-| Brand name | (the rolling dough — owner to confirm, fallback: "Forno") |
+| Brand name | (The pizza house — owner to confirm, fallback: "Forno") |
 | Tagline | Live. Fire. Neapolitan. |
 | Sub-tagline | Handcrafted · Fresh · Unlimited |
 | Phone | 8141908888 |

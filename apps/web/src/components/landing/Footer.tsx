@@ -9,13 +9,13 @@ export function Footer() {
         <div className="flex flex-col">
           <div className="flex items-center gap-2.5 text-foreground font-bold text-base tracking-tight mb-2">
             <img
-              src="/images/logo.jpg"
-              alt="The Rolling Dough Logo"
+              src="/images/images.jpg"
+              alt="The pizza house Logo"
               className="w-8 h-8 rounded-full object-cover border border-white/10 shadow-sm"
               width={32}
               height={32}
             />
-            <span>The Rolling Dough</span>
+            <span>The pizza house</span>
           </div>
           <p className="text-foreground-faint text-xs max-w-[28ch] leading-relaxed">
             Live fire Neapolitan pizza catering. Serving corporate, private, and public celebrations across Gujarat.
@@ -40,7 +40,7 @@ export function Footer() {
         {/* Legal & admin */}
         <div className="flex flex-col md:items-end gap-2 text-xs text-foreground-faint">
           <div>
-            <span>© {new Date().getFullYear()} The Rolling Dough. All rights reserved.</span>
+            <span>© {new Date().getFullYear()} The pizza house. All rights reserved.</span>
           </div>
           <div className="flex gap-4 mt-1">
             <Link to="/dashboard" className="hover:text-foreground transition-colors font-mono">
