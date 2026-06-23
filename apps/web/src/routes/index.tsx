@@ -1,34 +1,50 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { Nav } from "../components/ui/Nav";
+import { Hero } from "../components/landing/Hero";
+import { LocationsMarquee } from "../components/landing/LocationsMarquee";
+import { EventStackSection } from "../components/landing/EventStackSection";
+import { BentoGrid } from "../components/landing/BentoGrid";
+import { HowItWorks } from "../components/landing/HowItWorks";
+import { Testimonials } from "../components/landing/Testimonials";
+import { Footer } from "../components/landing/Footer";
 
 export const Route = createFileRoute("/")({
   component: HomeComponent,
 });
 
-const TITLE_TEXT = `
- ██████╗ ███████╗████████╗████████╗███████╗██████╗
- ██╔══██╗██╔════╝╚══██╔══╝╚══██╔══╝██╔════╝██╔══██╗
- ██████╔╝█████╗     ██║      ██║   █████╗  ██████╔╝
- ██╔══██╗██╔══╝     ██║      ██║   ██╔══╝  ██╔══██╗
- ██████╔╝███████╗   ██║      ██║   ███████╗██║  ██║
- ╚═════╝ ╚══════╝   ╚═╝      ╚═╝   ╚══════╝╚═╝  ╚═╝
-
- ████████╗    ███████╗████████╗ █████╗  ██████╗██╗  ██╗
- ╚══██╔══╝    ██╔════╝╚══██╔══╝██╔══██╗██╔════╝██║ ██╔╝
-    ██║       ███████╗   ██║   ███████║██║     █████╔╝
-    ██║       ╚════██║   ██║   ██╔══██║██║     ██╔═██╗
-    ██║       ███████║   ██║   ██║  ██║╚██████╗██║  ██╗
-    ╚═╝       ╚══════╝   ╚═╝   ╚═╝  ╚═╝ ╚═════╝╚═╝  ╚═╝
- `;
-
 function HomeComponent() {
   return (
-    <div className="container mx-auto max-w-3xl px-4 py-2">
-      <pre className="overflow-x-auto font-mono text-sm">{TITLE_TEXT}</pre>
-      <div className="grid gap-6">
-        <section className="rounded-lg border p-4">
-          <h2 className="mb-2 font-medium">API Status</h2>
-        </section>
-      </div>
+    <div className="relative overflow-x-hidden w-full min-h-screen bg-background text-foreground">
+      {/* Premium film grain background overlay */}
+      <div
+        className="fixed inset-0 pointer-events-none opacity-[0.015] bg-[url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0IiBoZWlnaHQ9IjQiPgo8cmVjdCB3aWR0aD0iNCIgaGVpZ2h0PSI0IiBmaWxsPSIjZmZmIiBmaWxsLW9wYWNpdHk9Ii4xNSIvPgo8L3N2Zz4=')]"
+        style={{ zIndex: 70 }}
+        aria-hidden
+      />
+
+      {/* Floating navigation */}
+      <Nav />
+
+      {/* Hero section */}
+      <Hero />
+
+      {/* Ticker marquee */}
+      <LocationsMarquee />
+
+      {/* GSAP Sticky-Stack event types */}
+      <EventStackSection />
+
+      {/* Asymmetrical Bento Grid */}
+      <BentoGrid />
+
+      {/* GSAP Horizontal-Pan How It Works */}
+      <HowItWorks />
+
+      {/* Customer reviews */}
+      <Testimonials />
+
+      {/* Footer */}
+      <Footer />
     </div>
   );
 }

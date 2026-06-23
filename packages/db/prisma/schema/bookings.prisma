@@ -1,0 +1,76 @@
+// ─────────────────────────────────────────────────────────────────────────────
+// Booking model — all catering enquiries and confirmed bookings
+// ─────────────────────────────────────────────────────────────────────────────
+
+model Booking {
+  id String @id @default(cuid())
+
+  // ── Customer Contact ────────────────────────────────────────────
+  customerName  String
+  customerEmail String
+  customerPhone String
+
+  // ── Event Details ────────────────────────────────────────────────
+  eventType       EventType
+  eventDate       DateTime
+  eventTime       String    // "HH:MM" e.g. "18:00"
+  guestCount      Int
+  city            City
+  venueAddress    String
+  specialRequests String?
+
+  // ── Package ──────────────────────────────────────────────────────
+  package Package @default(STANDARD)
+
+  // ── Status & Owner Actions ────────────────────────────────────────
+  status    BookingStatus @default(PENDING)
+  ownerNote String?
+
+  // ── Notification Tracking ─────────────────────────────────────────
+  ownerNotifiedAt     DateTime?
+  customerConfirmedAt DateTime?
+  customerRejectedAt  DateTime?
+
+  // ── Timestamps ────────────────────────────────────────────────────
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@index([status])
+  @@index([city])
+  @@index([eventDate])
+  @@index([customerEmail])
+  @@map("booking")
+}
+
+// ─────────────────────────────────────────────────────────────────────────────
+// Enums
+// ─────────────────────────────────────────────────────────────────────────────
+
+enum EventType {
+  CORPORATE
+  BIRTHDAY
+  PRIVATE_EVENT
+  WEDDING
+  ANNIVERSARY
+  OTHER
+}
+
+enum City {
+  AHMEDABAD
+  NADIAD
+  ANAND
+  VADODARA
+}
+
+enum BookingStatus {
+  PENDING
+  ACCEPTED
+  REJECTED
+  CANCELLED
+}
+
+enum Package {
+  STANDARD
+  PREMIUM
+  UNLIMITED
+}
