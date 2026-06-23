@@ -1,0 +1,3 @@
+{
+  "extends": "@therollingdough/config/tsconfig.base.json"
+}

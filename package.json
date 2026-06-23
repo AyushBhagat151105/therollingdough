@@ -1,0 +1,49 @@
+{
+  "name": "therollingdough",
+  "private": true,
+  "workspaces": {
+    "packages": [
+      "apps/*",
+      "packages/*"
+    ],
+    "catalog": {
+      "dotenv": "^17.4.2",
+      "zod": "^4.4.3",
+      "typescript": "^6.0.3",
+      "@types/node": "^25.9.3",
+      "@prisma/client": "^7.8.0",
+      "better-auth": "^1.6.18"
+    }
+  },
+  "type": "module",
+  "scripts": {
+    "dev": "turbo dev",
+    "build": "turbo build",
+    "check-types": "turbo check-types",
+    "dev:web": "turbo -F web dev",
+    "db:push": "turbo -F @therollingdough/db db:push",
+    "db:studio": "turbo -F @therollingdough/db db:studio",
+    "db:generate": "turbo -F @therollingdough/db db:generate",
+    "db:migrate": "turbo -F @therollingdough/db db:migrate",
+    "db:start": "turbo -F @therollingdough/db db:start",
+    "db:watch": "turbo -F @therollingdough/db db:watch",
+    "db:stop": "turbo -F @therollingdough/db db:stop",
+    "db:down": "turbo -F @therollingdough/db db:down"
+  },
+  "dependencies": {
+    "@therollingdough/env": "workspace:*",
+    "dotenv": "catalog:",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@therollingdough/config": "workspace:*",
+    "@types/node": "catalog:",
+    "turbo": "^2.9.18",
+    "typescript": "catalog:",
+    "vercel": "^54.14.0"
+  },
+  "overrides": {
+    "kysely": "0.28.17"
+  },
+  "packageManager": "bun@1.2.18"
+}

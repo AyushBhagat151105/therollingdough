@@ -1,0 +1,27 @@
+{
+  "name": "@therollingdough/auth",
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": {
+      "default": "./src/index.ts"
+    },
+    "./*": {
+      "default": "./src/*.ts"
+    }
+  },
+  "scripts": {},
+  "dependencies": {
+    "@better-auth/prisma-adapter": "^1.6.18",
+    "@therollingdough/db": "workspace:*",
+    "@therollingdough/env": "workspace:*",
+    "better-auth": "catalog:",
+    "dotenv": "catalog:",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@therollingdough/config": "workspace:*",
+    "typescript": "catalog:"
+  }
+}
