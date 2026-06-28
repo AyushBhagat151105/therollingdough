@@ -1,4 +1,5 @@
 "use client";
+
 import { useRef, useEffect } from "react";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
@@ -100,9 +101,9 @@ export function HowItWorks() {
               className="min-w-[80vw] md:min-w-[40vw] lg:min-w-[35vw] h-full flex flex-col justify-center px-10 md:px-16 border-r border-white/6 shrink-0"
             >
               {/* Outer shell — Double-Bezel card */}
-              <div className="rounded-[1.75rem] p-2 border border-white/8 bg-surface-raised/60">
+              <div className="rounded-2xl p-2 border border-white/8 bg-surface-raised/60">
                 {/* Inner core */}
-                <div className="rounded-[1.25rem] bg-surface p-8 shadow-[inset_0_1px_1px_rgba(255,255,255,0.04)]">
+                <div className="rounded-xl bg-surface p-8 shadow-[inset_0_1px_1px_rgba(255,255,255,0.04)]">
                   {/* Step number + icon */}
                   <div className="flex items-center justify-between mb-8">
                     <span className="font-mono text-[11px] text-foreground-faint uppercase tracking-[0.15em]">

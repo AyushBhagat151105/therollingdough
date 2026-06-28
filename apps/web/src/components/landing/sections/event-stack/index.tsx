@@ -1,4 +1,5 @@
 "use client";
+
 import { useRef, useEffect } from "react";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
@@ -9,7 +10,7 @@ gsap.registerPlugin(ScrollTrigger);
 const EVENTS = [
   {
     id: "corporate",
-    label: "01 — Corporate",
+    label: "Corporate",
     headline: "Where Business\nMeets Fire",
     description: "Elevate your company event with live-fired Neapolitan pizza. Unforgettable for clients and teams alike.",
     image: "/images/event-corporate.png",
@@ -17,7 +18,7 @@ const EVENTS = [
   },
   {
     id: "birthday",
-    label: "02 — Birthday",
+    label: "Birthday",
     headline: "Make Every\nYear Count",
     description: "From intimate 20s to grand 200-person celebrations. Live dough-spinning, fresh toppings, pure joy.",
     image: "/images/event-birthday.png",
@@ -25,7 +26,7 @@ const EVENTS = [
   },
   {
     id: "private",
-    label: "03 — Private",
+    label: "Private",
     headline: "Your Space,\nOur Kitchen",
     description: "House parties, intimate gatherings, family get-togethers. We turn any venue into a pizzeria.",
     image: "/images/event-private.png",
@@ -33,7 +34,7 @@ const EVENTS = [
   },
   {
     id: "wedding",
-    label: "04 — Wedding",
+    label: "Wedding",
     headline: "The Feast\nYour Guests\nWon't Forget",
     description: "A live pizza station at your reception is the statement that gets remembered. Unlimited servings, impeccable setup.",
     image: "/images/event-wedding.png",
@@ -79,10 +80,15 @@ export function EventStackSection() {
 
   return (
     <section id="events" ref={ref} className="relative">
+      {/* Section eyebrow */}
+      <div className="font-mono text-[11px] uppercase tracking-[0.22em] text-foreground-faint mb-6">
+        Event Types
+      </div>
+
       {EVENTS.map((ev, i) => (
         <div
           key={ev.id}
-          className="stack-card sticky top-0 min-h-dvh overflow-hidden"
+          className="stack-card sticky top-0 min-h-dvh overflow-hidden rounded-2xl"
           style={{ zIndex: i + 1 }}
         >
           {/* Full-bleed background image */}
@@ -101,7 +107,7 @@ export function EventStackSection() {
           <div className="relative h-full min-h-dvh flex flex-col justify-end p-8 md:p-16 max-w-[1400px] mx-auto w-full">
             <div className="max-w-2xl">
               {/* Label */}
-              <div className="font-mono text-[11px] uppercase tracking-[0.22em] text-foreground-faint mb-4">
+              <div className="font-mono text-[11px] text-foreground-faint mb-2">
                 {ev.label}
               </div>
 

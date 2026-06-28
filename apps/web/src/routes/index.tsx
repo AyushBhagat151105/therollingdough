@@ -1,12 +1,12 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Nav } from "../components/ui/Nav";
-import { Hero } from "../components/landing/Hero";
-import { LocationsMarquee } from "../components/landing/LocationsMarquee";
-import { EventStackSection } from "../components/landing/EventStackSection";
-import { BentoGrid } from "../components/landing/BentoGrid";
-import { HowItWorks } from "../components/landing/HowItWorks";
-import { Testimonials } from "../components/landing/Testimonials";
-import { Footer } from "../components/landing/Footer";
+import { Hero } from "../components/landing/sections/hero";
+import { LocationsMarquee } from "../components/landing/sections/locations-marquee";
+import { EventStackSection } from "../components/landing/sections/event-stack";
+import { BentoGrid } from "../components/landing/sections/bento-grid";
+import { HowItWorks } from "../components/landing/sections/how-it-works";
+import { Testimonials } from "../components/landing/sections/testimonials";
+import { Footer } from "../components/landing/sections/footer";
 
 export const Route = createFileRoute("/")({
   component: HomeComponent,
